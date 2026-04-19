@@ -1,0 +1,51 @@
+# Environment & secrets
+.env
+*.env
+.env.*
+
+# WAD files (large game data, may be proprietary)
+*.wad
+*.WAD
+*.pk3
+*.PK3
+*.ipk3
+
+# Compiled doomgeneric binary and build artifacts
+doomgeneric/doomgeneric
+doomgeneric/*.o
+doomgeneric/*.d
+doomgeneric/doomgeneric.exe
+Doom1.WAD
+
+# Shared memory / runtime files
+/tmp/doom_shm
+doom_shm
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+env/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Logs
+*.log
+doom_*.log
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
